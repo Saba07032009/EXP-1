@@ -2,7 +2,7 @@
 
 | Name: Sabarathinam S |  | Reg. No.:26018193 |  |
 |---|---|---|---|
-| Date: 17-11-2026 | | Batch / Section: B.E Cse | |
+| Date: 17-11-2026 | | Batch / Section: 26ODJ121 | |
 
 ---
 
